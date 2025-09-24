@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+
+<VBox alignment="CENTER" spacing="15" styleClass="root-box" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gaizkaFrost.ControladorRGB">
+
+    <!-- Rectángulo que cambiará de color -->
+    <Rectangle fx:id="colorBox" fill="blue" height="80.0" styleClass="color-rect" width="200.0">
+        <VBox.margin>
+            <Insets top="20.0" />
+        </VBox.margin></Rectangle>
+
+    <Label styleClass="info-label" text="Desplaza los sliders para cambiar el color" />
+
+    <VBox spacing="10">
+        <Label styleClass="slider-label" text="Rojo:" />
+        <Slider fx:id="sliderR" majorTickUnit="85" max="255" min="0" minorTickCount="4" showTickLabels="true" showTickMarks="true" value="0" />
+
+        <Label styleClass="slider-label" text="Verde:" />
+        <Slider fx:id="sliderG" majorTickUnit="85" max="255" min="0" minorTickCount="4" showTickLabels="true" showTickMarks="true" value="0" />
+
+        <Label styleClass="slider-label" text="Azul:" />
+        <Slider fx:id="sliderB" majorTickUnit="85" max="255" min="0" minorTickCount="4" showTickLabels="true" showTickMarks="true" value="255" />
+    </VBox>
+</VBox>

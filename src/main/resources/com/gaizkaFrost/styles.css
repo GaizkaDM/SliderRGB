@@ -1,0 +1,23 @@
+/* Fondo general */
+.root-box {
+    -fx-background-color: white;
+    -fx-padding: 15;
+}
+
+/* Rectángulo */
+.color-rect {
+    -fx-stroke: black;
+    -fx-stroke-width: 1;
+}
+
+/* Etiquetas */
+.info-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.slider-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #555555;
+}
